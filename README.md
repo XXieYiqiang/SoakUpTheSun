@@ -1,4 +1,4 @@
-# ☀️ SoakUpTheSun - Cloud-Based Visual Assistance Platform (WIP)
+# ☀️ SoakUpTheSun - Cloud-Based Visual Assistance Platform
 
 <div align="center">
 
