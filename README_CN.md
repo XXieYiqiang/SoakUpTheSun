@@ -1,4 +1,4 @@
-# ☀️ SoakUpTheSun - 视障人士全栈云辅助平台(持续开发中)
+# ☀️ SoakUpTheSun - 视障人士全栈云辅助平台
 
 <div align="center">
 
